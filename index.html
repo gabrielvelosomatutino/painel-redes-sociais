@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painel de Redes Sociais | Gabriel Veloso</title>
+<meta name="description" content="Painel interativo de desempenho em redes sociais de uma instituição fictícia, com dados simulados. Projeto de portfólio de Gabriel Veloso.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+  :root{
+    --paper:#F4F1EA; --card:#FBFAF6; --ink:#1C1B19; --muted:#6B675F; --line:#DDD7CB;
+    --ig:#C8553D; --fb:#3B5B8C; --li:#1E5B4F; --accent:#1E5B4F;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--paper);color:var(--ink);font-family:Manrope,system-ui,sans-serif;font-size:15px;line-height:1.55}
+  a{color:inherit}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+  header{padding:28px 0 8px}
+  .back{font-size:13px;color:var(--muted);text-decoration:none}
+  .back:hover{color:var(--ink)}
+  h1{font-family:Fraunces,serif;font-weight:600;font-size:clamp(30px,4vw,44px);line-height:1.1;margin:14px 0 8px;letter-spacing:-.01em}
+  .lead{color:var(--muted);max-width:720px}
+  .badge{display:inline-block;font-size:12px;font-weight:600;background:#EFE6D3;color:#7A5A1E;border-radius:99px;padding:3px 10px;margin-top:12px}
+  .controls{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin:26px 0 18px;padding:14px 16px;background:var(--card);border:1px solid var(--line);border-radius:12px}
+  .chips{display:flex;gap:6px;flex-wrap:wrap}
+  .chip{border:1px solid var(--line);background:transparent;border-radius:99px;padding:6px 14px;font:600 13px Manrope,sans-serif;cursor:pointer;color:var(--ink)}
+  .chip[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+  .controls label{font-size:13px;color:var(--muted);display:flex;gap:8px;align-items:center}
+  select{font:500 13px Manrope,sans-serif;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink)}
+  .kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+  .kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+  .kpi .l{font-size:12px;color:var(--muted);font-weight:600}
+  .kpi .v{font-family:Fraunces,serif;font-size:28px;font-weight:600;margin-top:4px;font-variant-numeric:tabular-nums}
+  .kpi .s{font-size:12px;color:var(--muted)}
+  .grid{display:grid;grid-template-columns:1.6fr 1fr;gap:12px;margin-top:12px}
+  .grid.b{grid-template-columns:1fr 1fr}
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+  .panel h2{font-size:15px;font-weight:700}
+  .panel p.sub{font-size:12.5px;color:var(--muted);margin-bottom:12px}
+  .chart{position:relative;height:280px}
+  table{width:100%;border-collapse:collapse;font-size:13px}
+  th{text-align:left;font-size:12px;color:var(--muted);font-weight:600;border-bottom:1px solid var(--line);padding:8px 6px}
+  td{padding:8px 6px;border-bottom:1px solid #ECE7DC;font-variant-numeric:tabular-nums}
+  td.n,th.n{text-align:right}
+  .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px}
+  .insights{margin:12px 0 0;background:var(--ink);color:var(--paper);border-radius:12px;padding:24px}
+  .insights h2{font-family:Fraunces,serif;font-weight:600;font-size:22px;margin-bottom:12px}
+  .insights ol{display:grid;grid-template-columns:1fr 1fr;gap:14px 28px;padding-left:18px}
+  .insights li{color:#D9D4C8}
+  .insights b{color:#fff}
+  footer{padding:28px 0 40px;font-size:12.5px;color:var(--muted)}
+  @media (max-width:900px){.kpis{grid-template-columns:repeat(2,1fr)}.grid,.grid.b{grid-template-columns:1fr}.insights ol{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="back" href="https://gabrielvelosomatutino.github.io/">← Voltar ao portfólio</a>
+    <h1>Desempenho em redes sociais</h1>
+    <p class="lead">Como uma instituição pública fictícia, o Instituto Horizonte, se saiu no Instagram, no Facebook e no LinkedIn entre janeiro e novembro de 2026. O painel responde a perguntas que aparecem em todo relatório mensal: onde está o alcance, o que gera conversa e o que vale repetir.</p>
+    <span class="badge">Dados simulados, gerados em Python</span>
+  </header>
+
+  <div class="controls" role="group" aria-label="Filtros">
+    <div class="chips" id="chips"></div>
+    <label>De <select id="de"></select></label>
+    <label>até <select id="ate"></select></label>
+  </div>
+
+  <section class="kpis" id="kpis"></section>
+
+  <div class="grid">
+    <div class="panel">
+      <h2>Alcance por mês</h2>
+      <p class="sub">Soma do alcance das publicações de cada mês, por rede</p>
+      <div class="chart"><canvas id="cMes"></canvas></div>
+    </div>
+    <div class="panel">
+      <h2>Formato: o que gera conversa</h2>
+      <p class="sub">Taxa de engajamento e salvamentos a cada mil pessoas alcançadas</p>
+      <div class="chart"><canvas id="cFormato"></canvas></div>
+    </div>
+  </div>
+
+  <div class="grid b">
+    <div class="panel">
+      <h2>Engajamento por tema</h2>
+      <p class="sub">Interações divididas pelo alcance</p>
+      <div class="chart"><canvas id="cTema"></canvas></div>
+    </div>
+    <div class="panel">
+      <h2>Horário de publicação</h2>
+      <p class="sub">Alcance médio por post em cada horário</p>
+      <div class="chart"><canvas id="cHora"></canvas></div>
+    </div>
+  </div>
+
+  <div class="panel" style="margin-top:12px">
+    <h2>Publicações com maior engajamento</h2>
+    <p class="sub">As oito com mais interações no filtro escolhido</p>
+    <div style="overflow-x:auto"><table id="top"></table></div>
+  </div>
+
+  <section class="insights">
+    <h2>O que os dados mostram</h2>
+    <ol>
+      <li><b>Instagram concentra cerca de dois terços do alcance</b> e tem a maior taxa de engajamento. O Facebook tem a maior base de seguidores, mas é onde as pessoas menos interagem.</li>
+      <li><b>Reels levam o conteúdo mais longe, carrosséis fazem as pessoas guardarem.</b> No Instagram, o carrossel teve mais de três vezes os salvamentos por mil alcançados do Reels.</li>
+      <li><b>Bastidores engajam quase o dobro de posts institucionais.</b> Mostrar quem faz o trabalho rende mais conversa do que comunicar a instituição em si.</li>
+      <li><b>O LinkedIn foi a rede que mais cresceu</b>, com cerca de 40% a mais de seguidores no período, e a semana do evento anual em agosto puxou o maior pico de alcance do ano.</li>
+    </ol>
+  </section>
+
+  <footer>
+    Projeto de portfólio de <a href="https://gabrielvelosomatutino.github.io/">Gabriel Veloso</a>. Os dados são fictícios e foram gerados pelo script do <a href="https://github.com/gabrielvelosomatutino/painel-redes-sociais">repositório</a>.
+  </footer>
+</div>
+
+<script>
+const COR = {Instagram:'#C8553D', Facebook:'#3B5B8C', LinkedIn:'#1E5B4F'};
+const REDES = ['Instagram','Facebook','LinkedIn'];
+const MESES = ['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
+const nf = new Intl.NumberFormat('pt-BR');
+const pf = v => (v*100).toLocaleString('pt-BR',{minimumFractionDigits:1,maximumFractionDigits:1})+'%';
+const compact = v => v>=1e6 ? (v/1e6).toLocaleString('pt-BR',{maximumFractionDigits:1})+' mi' : v>=1e3 ? (v/1e3).toLocaleString('pt-BR',{maximumFractionDigits:1})+' mil' : nf.format(v);
+const mesLabel = m => MESES[+m.slice(5,7)-1]+'/'+m.slice(2,4);
+
+Chart.defaults.font.family = 'Manrope, sans-serif';
+Chart.defaults.font.size = 12;
+Chart.defaults.color = '#6B675F';
+Chart.defaults.borderColor = '#ECE7DC';
+Chart.defaults.plugins.legend.labels.boxWidth = 10;
+Chart.defaults.plugins.legend.labels.usePointStyle = true;
+
+let PUBS = [], SEGS = [], estado = {rede:'Todas', de:null, ate:null}, charts = {};
+
+function parseCSV(txt){
+  const [cab, ...linhas] = txt.trim().split(/\r?\n/);
+  const cols = cab.split(',');
+  return linhas.map(l => { const v = l.split(','); const o = {}; cols.forEach((c,i)=>{ o[c] = isNaN(v[i]) || c==='id' ? v[i] : +v[i]; }); return o; });
+}
+const inter = p => p.curtidas + p.comentarios + p.compartilhamentos + p.salvamentos;
+
+async function iniciar(){
+  const [a,b] = await Promise.all([fetch('dados/publicacoes.csv').then(r=>r.text()), fetch('dados/seguidores.csv').then(r=>r.text())]);
+  PUBS = parseCSV(a).map(p => ({...p, mes:p.data.slice(0,7), inter:inter(p)}));
+  SEGS = parseCSV(b);
+  const meses = [...new Set(PUBS.map(p=>p.mes))].sort();
+  estado.de = meses[0]; estado.ate = meses[meses.length-1];
+  for (const id of ['de','ate']){
+    const s = document.getElementById(id);
+    s.innerHTML = meses.map(m=>`<option value="${m}">${mesLabel(m)}</option>`).join('');
+    s.value = estado[id];
+    s.onchange = () => { estado[id] = s.value; if (estado.de > estado.ate){ estado.de = estado.ate = s.value; document.getElementById('de').value = document.getElementById('ate').value = s.value; } render(); };
+  }
+  const chips = document.getElementById('chips');
+  chips.innerHTML = ['Todas',...REDES].map(r=>`<button class="chip" aria-pressed="${r==='Todas'}" data-r="${r}">${r}</button>`).join('');
+  chips.onclick = e => { const b = e.target.closest('button'); if(!b) return; estado.rede = b.dataset.r; chips.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed', x===b)); render(); };
+  render();
+}
+
+function filtrar(){
+  return PUBS.filter(p => (estado.rede==='Todas' || p.rede===estado.rede) && p.mes>=estado.de && p.mes<=estado.ate);
+}
+
+function agrupar(arr, chave){
+  const m = new Map();
+  for (const p of arr){ const k = typeof chave==='function'?chave(p):p[chave]; if(!m.has(k)) m.set(k,[]); m.get(k).push(p); }
+  return m;
+}
+const soma = (arr,c) => arr.reduce((s,p)=>s+p[c],0);
+
+function desenhar(id, cfg){
+  if (charts[id]) charts[id].destroy();
+  charts[id] = new Chart(document.getElementById(id), cfg);
+}
+
+function render(){
+  const d = filtrar();
+  const redes = estado.rede==='Todas' ? REDES : [estado.rede];
+  const alc = soma(d,'alcance'), it = soma(d,'inter'), sv = soma(d,'salvamentos');
+  const segIni = SEGS.filter(s=>redes.includes(s.rede) && s.mes===estado.de).reduce((a,s)=>a+s.seguidores,0);
+  const segFim = SEGS.filter(s=>redes.includes(s.rede) && s.mes===estado.ate).reduce((a,s)=>a+s.seguidores,0);
+  const kpis = [
+    ['Publicações', nf.format(d.length), `${redes.length===1?redes[0]:'três redes'}`],
+    ['Alcance total', compact(alc), `${compact(Math.round(alc/Math.max(d.length,1)))} por post`],
+    ['Taxa de engajamento', pf(alc?it/alc:0), `${compact(it)} interações`],
+    ['Salvamentos', (alc? (sv/alc*1000):0).toLocaleString('pt-BR',{maximumFractionDigits:1}), 'a cada mil alcançados'],
+    ['Seguidores', compact(segFim), `${segFim>=segIni?'+':''}${nf.format(segFim-segIni)} no período`],
+  ];
+  document.getElementById('kpis').innerHTML = kpis.map(([l,v,s])=>`<div class="kpi"><div class="l">${l}</div><div class="v">${v}</div><div class="s">${s}</div></div>`).join('');
+
+  // alcance por mês
+  const meses = [...new Set(d.map(p=>p.mes))].sort();
+  desenhar('cMes', {type:'bar', data:{labels:meses.map(mesLabel), datasets:redes.map(r=>({label:r, data:meses.map(m=>soma(d.filter(p=>p.rede===r&&p.mes===m),'alcance')), backgroundColor:COR[r], borderRadius:3, maxBarThickness:34}))},
+    options:{maintainAspectRatio:false, scales:{x:{stacked:true,grid:{display:false}}, y:{stacked:true, ticks:{callback:compact}}}, plugins:{tooltip:{callbacks:{label:c=>`${c.dataset.label}: ${nf.format(c.raw)}`}}}}});
+
+  // formato
+  const gf = [...agrupar(d, p=>estado.rede==='Todas' ? `${p.formato} · ${{Instagram:'IG',Facebook:'FB',LinkedIn:'LI'}[p.rede]}` : p.formato)].map(([k,a])=>({k, tx:soma(a,'inter')/soma(a,'alcance'), sv:soma(a,'salvamentos')/soma(a,'alcance')*1000, rede:a[0].rede})).sort((a,b)=>b.tx-a.tx);
+  desenhar('cFormato', {type:'bar', data:{labels:gf.map(g=>g.k), datasets:[
+      {label:'Engajamento', data:gf.map(g=>g.tx*100), backgroundColor:gf.map(g=>COR[g.rede]), borderRadius:3, xAxisID:'x'},
+      {label:'Salvamentos por mil', data:gf.map(g=>g.sv), backgroundColor:'#D9A44199', borderRadius:3, xAxisID:'x2'}]},
+    options:{indexAxis:'y', maintainAspectRatio:false, scales:{x:{position:'bottom', ticks:{callback:v=>v+'%'}}, x2:{position:'top', grid:{display:false}}, y:{grid:{display:false}}},
+      plugins:{tooltip:{callbacks:{label:c=>c.datasetIndex===0?`Engajamento: ${c.raw.toFixed(1).replace('.',',')}%`:`Salvamentos por mil: ${c.raw.toFixed(1).replace('.',',')}`}}}}});
+
+  // tema
+  const gt = [...agrupar(d,'tema')].map(([k,a])=>({k, tx:soma(a,'inter')/soma(a,'alcance')})).sort((a,b)=>b.tx-a.tx);
+  desenhar('cTema', {type:'bar', data:{labels:gt.map(g=>g.k), datasets:[{data:gt.map(g=>g.tx*100), backgroundColor:gt.map((g,i)=>i===0?'#1E5B4F':'#B9C7BF'), borderRadius:3}]},
+    options:{indexAxis:'y', maintainAspectRatio:false, scales:{x:{ticks:{callback:v=>v+'%'}}, y:{grid:{display:false}}}, plugins:{legend:{display:false}, tooltip:{callbacks:{label:c=>c.raw.toFixed(1).replace('.',',')+'%'}}}}});
+
+  // hora
+  const gh = [...agrupar(d,'hora')].map(([k,a])=>({k, m:soma(a,'alcance')/a.length})).sort((a,b)=>a.k.localeCompare(b.k));
+  const max = Math.max(...gh.map(g=>g.m));
+  desenhar('cHora', {type:'bar', data:{labels:gh.map(g=>g.k.replace(':00','h')), datasets:[{data:gh.map(g=>Math.round(g.m)), backgroundColor:gh.map(g=>g.m===max?'#C8553D':'#E3C9BF'), borderRadius:3}]},
+    options:{maintainAspectRatio:false, scales:{x:{grid:{display:false}}, y:{ticks:{callback:compact}}}, plugins:{legend:{display:false}, tooltip:{callbacks:{label:c=>nf.format(c.raw)+' de alcance médio'}}}}});
+
+  // top
+  const top = [...d].sort((a,b)=>b.inter-a.inter).slice(0,8);
+  const dt = s => s.slice(8,10)+'/'+s.slice(5,7);
+  document.getElementById('top').innerHTML = `<tr><th>Data</th><th>Rede</th><th>Formato</th><th>Tema</th><th class="n">Alcance</th><th class="n">Interações</th><th class="n">Engajamento</th></tr>` +
+    top.map(p=>`<tr><td>${dt(p.data)}</td><td><span class="dot" style="background:${COR[p.rede]}"></span>${p.rede}</td><td>${p.formato}</td><td>${p.tema}</td><td class="n">${nf.format(p.alcance)}</td><td class="n">${nf.format(p.inter)}</td><td class="n">${pf(p.inter/p.alcance)}</td></tr>`).join('');
+}
+
+iniciar();
+</script>
+</body>
+</html>
