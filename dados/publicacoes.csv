@@ -1,0 +1,356 @@
+id,data,hora,rede,formato,tema,alcance,impressoes,curtidas,comentarios,compartilhamentos,salvamentos,cliques_link
+P0001,2026-01-01,12:00,Instagram,Carrossel,Serviços ao público,11922,16723,624,59,75,151,102
+P0277,2026-01-01,12:00,LinkedIn,Carrossel,Institucional,2186,2654,69,6,8,16,19
+P0154,2026-01-01,18:00,Facebook,Vídeo,Utilidade pública,6436,9110,126,12,15,5,69
+P0278,2026-01-02,09:00,LinkedIn,Carrossel,Datas comemorativas,1899,2418,72,6,8,17,8
+P0155,2026-01-02,18:00,Facebook,Imagem,Utilidade pública,2872,3378,55,5,6,3,28
+P0002,2026-01-05,09:00,Instagram,Reels,Serviços ao público,9554,12392,335,31,40,27,106
+P0156,2026-01-05,13:00,Facebook,Imagem,Serviços ao público,2461,2865,35,3,4,2,21
+P0279,2026-01-05,13:00,LinkedIn,Imagem,Eventos,2506,3494,87,8,10,5,26
+P0157,2026-01-06,12:00,Facebook,Imagem,Eventos,2802,3549,55,5,6,3,24
+P0003,2026-01-06,17:00,Instagram,Reels,Bastidores,9591,11870,507,48,61,41,81
+P0004,2026-01-07,13:00,Instagram,Imagem,Datas comemorativas,3291,4276,91,8,11,6,28
+P0005,2026-01-08,19:00,Instagram,Carrossel,Institucional,4394,6347,187,17,22,45,37
+P0006,2026-01-09,12:00,Instagram,Imagem,Institucional,7601,10270,226,21,27,15,62
+P0158,2026-01-09,18:00,Facebook,Link,Institucional,1122,1564,7,0,0,0,21
+P0159,2026-01-12,11:00,Facebook,Imagem,Eventos,3593,4497,65,6,7,4,14
+P0007,2026-01-12,19:00,Instagram,Imagem,Serviços ao público,7690,9422,343,32,41,23,90
+P0008,2026-01-13,20:00,Instagram,Imagem,Institucional,6691,9364,154,14,18,10,37
+P0009,2026-01-14,19:00,Instagram,Reels,Institucional,7770,10722,263,24,32,21,60
+P0010,2026-01-15,08:00,Instagram,Carrossel,Datas comemorativas,6977,9466,372,35,45,90,33
+P0160,2026-01-15,20:00,Facebook,Imagem,Bastidores,1243,1761,18,1,2,1,11
+P0280,2026-01-16,20:00,LinkedIn,Carrossel,Bastidores,3419,4079,168,15,20,41,20
+P0161,2026-01-17,20:00,Facebook,Vídeo,Institucional,4994,7235,49,4,6,2,48
+P0162,2026-01-19,20:00,Facebook,Vídeo,Institucional,3796,5227,44,4,5,1,16
+P0163,2026-01-21,08:00,Facebook,Vídeo,Utilidade pública,2909,3780,43,4,5,1,15
+P0164,2026-01-22,11:00,Facebook,Imagem,Datas comemorativas,1563,2003,14,1,1,0,12
+P0011,2026-01-22,19:00,Instagram,Reels,Bastidores,9924,14141,672,63,81,54,51
+P0012,2026-01-23,09:00,Instagram,Carrossel,Institucional,4719,6200,139,13,16,33,20
+P0165,2026-01-23,12:00,Facebook,Link,Bastidores,1153,1477,12,1,1,0,26
+P0166,2026-01-25,12:00,Facebook,Vídeo,Bastidores,2963,3757,68,6,8,2,35
+P0167,2026-01-26,09:00,Facebook,Imagem,Eventos,2731,3278,35,3,4,2,15
+P0013,2026-01-26,19:00,Instagram,Reels,Datas comemorativas,10912,14815,334,31,40,27,95
+P0014,2026-01-27,11:00,Instagram,Carrossel,Eventos,5940,7181,427,40,51,103,48
+P0168,2026-01-27,20:00,Facebook,Imagem,Utilidade pública,2759,3864,52,4,6,3,14
+P0015,2026-01-28,08:00,Instagram,Reels,Serviços ao público,19400,22458,1097,103,133,88,224
+P0169,2026-01-28,11:00,Facebook,Vídeo,Serviços ao público,5879,7933,116,11,14,4,27
+P0016,2026-01-29,17:00,Instagram,Carrossel,Utilidade pública,12352,14837,694,65,84,168,110
+P0017,2026-01-31,12:00,Instagram,Carrossel,Utilidade pública,8451,12054,458,43,55,111,47
+P0170,2026-02-03,18:00,Facebook,Vídeo,Bastidores,7392,9581,149,14,18,6,57
+P0018,2026-02-03,19:00,Instagram,Imagem,Eventos,3817,5484,181,17,22,12,31
+P0281,2026-02-04,12:00,LinkedIn,Artigo,Utilidade pública,1846,2149,69,6,8,11,46
+P0019,2026-02-04,13:00,Instagram,Imagem,Utilidade pública,5136,6436,154,14,18,10,33
+P0171,2026-02-04,18:00,Facebook,Vídeo,Eventos,4828,5654,81,7,9,3,57
+P0020,2026-02-05,13:00,Instagram,Carrossel,Utilidade pública,7407,10288,419,39,51,102,36
+P0172,2026-02-05,18:00,Facebook,Imagem,Bastidores,2141,2937,41,3,5,2,13
+P0282,2026-02-06,18:00,LinkedIn,Carrossel,Bastidores,1997,2369,93,8,11,22,19
+P0173,2026-02-07,20:00,Facebook,Imagem,Datas comemorativas,5469,6394,52,4,6,3,56
+P0174,2026-02-09,08:00,Facebook,Vídeo,Datas comemorativas,4293,6100,67,6,8,2,34
+P0283,2026-02-09,13:00,LinkedIn,Artigo,Datas comemorativas,985,1136,29,2,3,4,14
+P0021,2026-02-09,17:00,Instagram,Imagem,Utilidade pública,4296,6179,192,18,23,12,40
+P0022,2026-02-10,20:00,Instagram,Reels,Institucional,5577,7636,153,14,18,12,55
+P0023,2026-02-11,20:00,Instagram,Carrossel,Datas comemorativas,3949,4963,140,13,17,34,17
+P0284,2026-02-12,17:00,LinkedIn,Carrossel,Utilidade pública,3523,4081,176,16,21,42,31
+P0024,2026-02-14,09:00,Instagram,Reels,Institucional,6326,8056,172,16,20,13,28
+P0285,2026-02-15,08:00,LinkedIn,Imagem,Bastidores,981,1415,28,2,3,1,11
+P0175,2026-02-16,17:00,Facebook,Vídeo,Institucional,4309,5414,36,3,4,1,20
+P0025,2026-02-17,12:00,Instagram,Reels,Serviços ao público,14501,20068,820,77,99,66,98
+P0176,2026-02-19,09:00,Facebook,Imagem,Eventos,1087,1512,14,1,1,0,9
+P0177,2026-02-20,20:00,Facebook,Imagem,Serviços ao público,3318,4398,58,5,7,3,14
+P0026,2026-02-23,09:00,Instagram,Carrossel,Datas comemorativas,11831,14986,569,53,69,138,134
+P0178,2026-02-24,12:00,Facebook,Imagem,Eventos,3332,4685,63,5,7,4,28
+P0286,2026-02-24,17:00,LinkedIn,Imagem,Bastidores,921,1121,33,3,4,2,5
+P0027,2026-02-25,08:00,Instagram,Carrossel,Utilidade pública,6266,8927,398,37,48,96,63
+P0287,2026-02-25,09:00,LinkedIn,Carrossel,Bastidores,2255,2783,88,8,10,21,20
+P0179,2026-02-25,11:00,Facebook,Imagem,Bastidores,1629,2036,35,3,4,2,13
+P0028,2026-02-26,08:00,Instagram,Carrossel,Institucional,4571,5411,171,16,20,41,44
+P0180,2026-02-26,18:00,Facebook,Imagem,Serviços ao público,2247,3128,30,2,3,2,16
+P0288,2026-02-27,08:00,LinkedIn,Imagem,Eventos,1313,1889,35,3,4,2,10
+P0181,2026-02-27,13:00,Facebook,Imagem,Institucional,984,1419,7,0,0,0,8
+P0029,2026-02-28,13:00,Instagram,Reels,Bastidores,8362,10167,418,39,50,33,61
+P0182,2026-03-02,17:00,Facebook,Vídeo,Utilidade pública,4111,5539,66,6,8,2,36
+P0030,2026-03-05,12:00,Instagram,Reels,Eventos,8634,10744,453,42,55,36,52
+P0183,2026-03-05,13:00,Facebook,Imagem,Serviços ao público,1802,2495,24,2,3,1,16
+P0031,2026-03-09,13:00,Instagram,Carrossel,Institucional,3649,5116,148,14,18,36,16
+P0289,2026-03-10,08:00,LinkedIn,Imagem,Bastidores,1112,1579,29,2,3,1,11
+P0184,2026-03-10,13:00,Facebook,Link,Datas comemorativas,904,1216,5,0,0,0,28
+P0032,2026-03-11,20:00,Instagram,Reels,Eventos,22131,26994,1455,137,176,117,256
+P0185,2026-03-12,17:00,Facebook,Link,Utilidade pública,1928,2554,22,2,2,0,31
+P0290,2026-03-12,20:00,LinkedIn,Carrossel,Utilidade pública,5162,5977,207,19,25,50,51
+P0291,2026-03-13,09:00,LinkedIn,Imagem,Institucional,1402,1762,19,1,2,1,5
+P0033,2026-03-13,19:00,Instagram,Reels,Bastidores,13452,17812,763,72,92,61,138
+P0034,2026-03-14,19:00,Instagram,Carrossel,Eventos,15463,19511,1030,97,125,250,72
+P0186,2026-03-16,08:00,Facebook,Link,Institucional,1005,1445,4,0,0,0,24
+P0035,2026-03-16,20:00,Instagram,Carrossel,Serviços ao público,8437,12140,565,53,68,137,59
+P0187,2026-03-17,09:00,Facebook,Imagem,Bastidores,1581,1906,35,3,4,2,18
+P0036,2026-03-17,20:00,Instagram,Carrossel,Eventos,7372,9942,415,39,50,101,72
+P0037,2026-03-18,20:00,Instagram,Imagem,Bastidores,4068,5446,172,16,21,11,48
+P0188,2026-03-20,08:00,Facebook,Link,Institucional,2086,2783,14,1,1,0,48
+P0292,2026-03-22,13:00,LinkedIn,Carrossel,Eventos,2827,3420,126,11,15,30,33
+P0293,2026-03-23,12:00,LinkedIn,Carrossel,Utilidade pública,2292,2822,101,9,12,24,16
+P0189,2026-03-24,13:00,Facebook,Imagem,Institucional,1747,2265,16,1,1,1,16
+P0038,2026-03-26,11:00,Instagram,Carrossel,Serviços ao público,5737,7746,239,22,29,58,28
+P0294,2026-03-26,20:00,LinkedIn,Artigo,Bastidores,1875,2619,82,7,10,13,34
+P0295,2026-03-27,13:00,LinkedIn,Artigo,Utilidade pública,1713,1986,71,6,8,11,48
+P0039,2026-03-30,11:00,Instagram,Reels,Institucional,8332,9850,207,19,25,16,55
+P0296,2026-03-30,13:00,LinkedIn,Imagem,Eventos,3247,3903,85,8,10,5,35
+P0040,2026-04-01,17:00,Instagram,Reels,Serviços ao público,11082,13936,529,50,64,42,66
+P0297,2026-04-03,11:00,LinkedIn,Carrossel,Datas comemorativas,3863,5169,117,11,14,28,45
+P0190,2026-04-03,18:00,Facebook,Link,Datas comemorativas,1609,1941,12,1,1,0,38
+P0041,2026-04-05,13:00,Instagram,Imagem,Utilidade pública,3747,4940,119,11,14,8,27
+P0298,2026-04-05,13:00,LinkedIn,Imagem,Utilidade pública,1410,1758,36,3,4,2,15
+P0299,2026-04-06,17:00,LinkedIn,Carrossel,Institucional,2844,3964,80,7,9,19,15
+P0042,2026-04-06,19:00,Instagram,Imagem,Datas comemorativas,4218,5722,143,13,17,9,24
+P0300,2026-04-07,12:00,LinkedIn,Imagem,Serviços ao público,2948,3432,60,5,7,4,33
+P0043,2026-04-07,18:00,Instagram,Imagem,Utilidade pública,4802,6143,189,17,22,12,47
+P0044,2026-04-08,19:00,Instagram,Reels,Bastidores,8308,9911,422,39,51,34,55
+P0045,2026-04-10,18:00,Instagram,Carrossel,Datas comemorativas,5444,6415,219,20,26,53,39
+P0191,2026-04-10,18:00,Facebook,Link,Eventos,2467,3256,21,2,2,0,30
+P0301,2026-04-13,20:00,LinkedIn,Imagem,Utilidade pública,1939,2232,57,5,7,3,16
+P0192,2026-04-14,08:00,Facebook,Imagem,Bastidores,1778,2565,37,3,4,2,13
+P0302,2026-04-15,08:00,LinkedIn,Imagem,Eventos,1613,2156,53,5,6,3,9
+P0193,2026-04-17,09:00,Facebook,Imagem,Serviços ao público,2602,3566,46,4,5,3,14
+P0046,2026-04-17,17:00,Instagram,Carrossel,Datas comemorativas,3486,4742,128,12,15,31,21
+P0047,2026-04-18,18:00,Instagram,Carrossel,Institucional,7801,10460,214,20,26,52,78
+P0194,2026-04-19,13:00,Facebook,Vídeo,Utilidade pública,4518,6360,86,8,10,3,25
+P0303,2026-04-19,19:00,LinkedIn,Carrossel,Eventos,4008,4665,153,14,18,37,21
+P0304,2026-04-20,13:00,LinkedIn,Imagem,Datas comemorativas,774,1031,13,1,1,0,7
+P0195,2026-04-20,20:00,Facebook,Imagem,Utilidade pública,3001,4078,45,4,5,3,31
+P0196,2026-04-21,12:00,Facebook,Vídeo,Utilidade pública,7547,10416,105,9,12,4,89
+P0048,2026-04-21,20:00,Instagram,Imagem,Utilidade pública,4552,5970,136,12,16,9,43
+P0049,2026-04-22,12:00,Instagram,Reels,Bastidores,13800,16218,862,81,104,69,133
+P0305,2026-04-23,18:00,LinkedIn,Carrossel,Eventos,2223,3194,118,11,14,28,24
+P0050,2026-04-23,20:00,Instagram,Carrossel,Institucional,5519,7126,173,16,21,42,63
+P0051,2026-04-27,13:00,Instagram,Carrossel,Bastidores,3311,4059,170,16,20,41,34
+P0197,2026-04-27,13:00,Facebook,Link,Serviços ao público,2191,3131,19,1,2,0,42
+P0306,2026-04-29,11:00,LinkedIn,Imagem,Datas comemorativas,2887,3490,69,6,8,4,26
+P0052,2026-04-29,18:00,Instagram,Reels,Datas comemorativas,8116,11100,353,33,42,28,88
+P0053,2026-05-01,09:00,Instagram,Imagem,Utilidade pública,6472,7594,266,25,32,17,44
+P0198,2026-05-01,12:00,Facebook,Imagem,Institucional,1140,1609,10,0,1,0,8
+P0307,2026-05-03,13:00,LinkedIn,Carrossel,Datas comemorativas,1768,2037,45,4,5,11,20
+P0199,2026-05-03,18:00,Facebook,Link,Institucional,896,1128,5,0,0,0,31
+P0200,2026-05-05,11:00,Facebook,Imagem,Bastidores,1137,1576,16,1,1,1,10
+P0054,2026-05-07,09:00,Instagram,Imagem,Datas comemorativas,2980,4197,71,6,8,4,16
+P0308,2026-05-07,11:00,LinkedIn,Imagem,Eventos,3453,4324,93,8,11,6,35
+P0201,2026-05-07,17:00,Facebook,Link,Institucional,1235,1442,8,0,1,0,32
+P0202,2026-05-09,11:00,Facebook,Link,Bastidores,1671,2136,17,1,2,0,43
+P0055,2026-05-10,17:00,Instagram,Carrossel,Bastidores,9494,11351,678,64,82,164,78
+P0056,2026-05-11,11:00,Instagram,Imagem,Datas comemorativas,4426,6138,141,13,17,9,18
+P0203,2026-05-11,12:00,Facebook,Link,Institucional,1368,1929,7,0,0,0,29
+P0309,2026-05-12,20:00,LinkedIn,Artigo,Eventos,2718,3806,124,11,15,20,57
+P0310,2026-05-13,11:00,LinkedIn,Imagem,Eventos,2882,3883,89,8,10,6,22
+P0057,2026-05-13,17:00,Instagram,Reels,Institucional,6057,8201,205,19,25,16,60
+P0058,2026-05-14,08:00,Instagram,Carrossel,Institucional,3584,4853,155,14,18,37,16
+P0311,2026-05-14,17:00,LinkedIn,Artigo,Datas comemorativas,1057,1219,31,2,3,5,21
+P0204,2026-05-14,20:00,Facebook,Vídeo,Bastidores,6103,7291,95,9,11,3,61
+P0059,2026-05-15,20:00,Instagram,Imagem,Eventos,3551,4357,162,15,19,10,37
+P0060,2026-05-17,18:00,Instagram,Reels,Serviços ao público,15106,20370,821,77,99,66,89
+P0061,2026-05-18,18:00,Instagram,Reels,Institucional,11648,14473,336,31,40,27,66
+P0205,2026-05-20,12:00,Facebook,Imagem,Bastidores,3336,3950,69,6,8,4,31
+P0062,2026-05-21,12:00,Instagram,Carrossel,Eventos,10756,14438,555,52,67,135,57
+P0312,2026-05-21,12:00,LinkedIn,Carrossel,Datas comemorativas,2781,3980,90,8,10,21,18
+P0063,2026-05-22,08:00,Instagram,Imagem,Utilidade pública,5976,7354,272,25,33,18,54
+P0206,2026-05-22,12:00,Facebook,Imagem,Bastidores,2780,3433,59,5,7,3,28
+P0313,2026-05-25,08:00,LinkedIn,Carrossel,Eventos,2766,3221,110,10,13,26,16
+P0064,2026-05-25,17:00,Instagram,Carrossel,Bastidores,5762,8302,446,42,54,108,48
+P0207,2026-05-25,17:00,Facebook,Link,Institucional,2146,2574,10,1,1,0,57
+P0065,2026-05-26,08:00,Instagram,Carrossel,Institucional,3987,4998,158,14,19,38,30
+P0208,2026-05-28,12:00,Facebook,Vídeo,Datas comemorativas,4100,4975,45,4,5,1,34
+P0066,2026-05-28,13:00,Instagram,Carrossel,Serviços ao público,5891,7574,247,23,30,60,48
+P0067,2026-05-29,19:00,Instagram,Imagem,Institucional,4449,5151,89,8,10,6,29
+P0068,2026-05-31,08:00,Instagram,Imagem,Serviços ao público,5747,8270,219,20,26,14,28
+P0209,2026-05-31,08:00,Facebook,Link,Institucional,943,1298,5,0,0,0,18
+P0069,2026-06-02,19:00,Instagram,Carrossel,Bastidores,8253,10528,561,53,68,136,89
+P0070,2026-06-03,12:00,Instagram,Carrossel,Utilidade pública,12013,13873,717,67,87,174,94
+P0314,2026-06-04,17:00,LinkedIn,Carrossel,Utilidade pública,2457,3081,81,7,9,19,19
+P0071,2026-06-05,11:00,Instagram,Reels,Utilidade pública,5790,8158,255,24,31,20,58
+P0315,2026-06-05,19:00,LinkedIn,Imagem,Serviços ao público,3811,4768,82,7,9,5,38
+P0210,2026-06-06,20:00,Facebook,Imagem,Institucional,3476,4718,39,3,4,2,27
+P0316,2026-06-08,09:00,LinkedIn,Artigo,Eventos,1921,2541,64,6,7,10,38
+P0072,2026-06-09,17:00,Instagram,Carrossel,Institucional,7301,10165,272,25,33,66,55
+P0211,2026-06-10,20:00,Facebook,Vídeo,Serviços ao público,4634,5709,74,7,9,3,23
+P0212,2026-06-11,12:00,Facebook,Vídeo,Bastidores,3401,3957,51,4,6,2,19
+P0073,2026-06-12,12:00,Instagram,Imagem,Eventos,4328,6193,168,15,20,11,26
+P0213,2026-06-13,13:00,Facebook,Vídeo,Serviços ao público,4979,7165,74,7,9,3,59
+P0074,2026-06-13,20:00,Instagram,Carrossel,Datas comemorativas,4256,6021,203,19,24,49,29
+P0214,2026-06-14,17:00,Facebook,Vídeo,Datas comemorativas,3520,4898,53,5,6,2,32
+P0075,2026-06-15,08:00,Instagram,Imagem,Datas comemorativas,2018,2694,52,4,6,3,8
+P0317,2026-06-15,13:00,LinkedIn,Imagem,Institucional,836,1056,14,1,1,1,5
+P0215,2026-06-16,09:00,Facebook,Imagem,Datas comemorativas,1968,2718,21,2,2,1,20
+P0076,2026-06-16,20:00,Instagram,Imagem,Serviços ao público,3321,4636,125,11,15,8,19
+P0318,2026-06-17,08:00,LinkedIn,Carrossel,Serviços ao público,3581,4219,167,15,20,40,14
+P0077,2026-06-17,19:00,Instagram,Reels,Utilidade pública,14343,17232,677,64,82,54,128
+P0078,2026-06-18,18:00,Instagram,Reels,Bastidores,8096,10146,388,36,47,31,38
+P0079,2026-06-20,12:00,Instagram,Imagem,Institucional,4923,6137,130,12,15,8,46
+P0080,2026-06-22,09:00,Instagram,Reels,Utilidade pública,24474,31906,1142,108,138,92,208
+P0319,2026-06-22,09:00,LinkedIn,Imagem,Serviços ao público,1829,2313,52,4,6,3,20
+P0081,2026-06-23,08:00,Instagram,Carrossel,Institucional,5271,6541,179,17,21,43,31
+P0216,2026-06-23,19:00,Facebook,Vídeo,Serviços ao público,4566,5414,92,8,11,3,32
+P0082,2026-06-26,08:00,Instagram,Reels,Institucional,12452,16523,431,40,52,34,120
+P0083,2026-07-02,20:00,Instagram,Reels,Institucional,7809,9672,211,20,25,17,58
+P0084,2026-07-03,19:00,Instagram,Carrossel,Serviços ao público,8510,9960,541,51,65,131,64
+P0320,2026-07-07,08:00,LinkedIn,Artigo,Eventos,2497,3304,99,9,12,16,78
+P0217,2026-07-08,12:00,Facebook,Link,Eventos,6075,8211,58,5,7,1,99
+P0321,2026-07-08,19:00,LinkedIn,Imagem,Bastidores,1382,1870,40,3,4,2,9
+P0085,2026-07-09,19:00,Instagram,Carrossel,Utilidade pública,7943,9207,378,35,46,92,70
+P0218,2026-07-09,19:00,Facebook,Imagem,Bastidores,1906,2299,30,2,3,2,14
+P0086,2026-07-10,18:00,Instagram,Carrossel,Datas comemorativas,3840,4680,154,14,18,37,39
+P0087,2026-07-11,18:00,Instagram,Reels,Institucional,6408,8095,239,22,29,19,53
+P0088,2026-07-14,08:00,Instagram,Reels,Bastidores,23301,31480,1206,114,146,97,251
+P0219,2026-07-14,12:00,Facebook,Imagem,Datas comemorativas,1579,2208,19,1,2,1,7
+P0322,2026-07-15,12:00,LinkedIn,Carrossel,Eventos,2320,3316,83,7,10,20,19
+P0089,2026-07-15,19:00,Instagram,Imagem,Datas comemorativas,6321,8243,208,19,25,14,65
+P0220,2026-07-16,11:00,Facebook,Vídeo,Institucional,4272,5733,35,3,4,1,42
+P0323,2026-07-16,13:00,LinkedIn,Imagem,Bastidores,1585,1905,64,6,7,4,8
+P0090,2026-07-16,20:00,Instagram,Imagem,Eventos,6858,8607,332,31,40,22,61
+P0324,2026-07-19,13:00,LinkedIn,Carrossel,Institucional,1296,1742,31,3,3,7,10
+P0325,2026-07-20,08:00,LinkedIn,Artigo,Serviços ao público,1021,1411,32,3,4,5,33
+P0091,2026-07-20,17:00,Instagram,Carrossel,Utilidade pública,8738,10125,590,55,71,143,95
+P0221,2026-07-20,19:00,Facebook,Imagem,Serviços ao público,2706,3274,35,3,4,2,31
+P0092,2026-07-21,18:00,Instagram,Reels,Institucional,8664,10044,259,24,31,21,47
+P0093,2026-07-22,18:00,Instagram,Reels,Eventos,8933,11951,506,47,61,41,106
+P0094,2026-07-23,09:00,Instagram,Reels,Serviços ao público,14397,20127,640,60,77,51,131
+P0222,2026-07-24,11:00,Facebook,Imagem,Serviços ao público,2797,3786,43,4,5,2,27
+P0095,2026-07-24,17:00,Instagram,Imagem,Utilidade pública,6403,8259,225,21,27,15,33
+P0096,2026-07-26,11:00,Instagram,Imagem,Utilidade pública,5782,8379,217,20,26,14,57
+P0097,2026-07-27,13:00,Instagram,Carrossel,Serviços ao público,9134,10966,479,45,58,116,62
+P0223,2026-07-28,08:00,Facebook,Imagem,Serviços ao público,2624,3487,36,3,4,2,14
+P0224,2026-07-29,18:00,Facebook,Imagem,Utilidade pública,5909,7959,71,6,8,4,41
+P0225,2026-07-31,09:00,Facebook,Vídeo,Institucional,3387,4750,45,4,5,1,14
+P0098,2026-07-31,12:00,Instagram,Imagem,Serviços ao público,3659,4842,127,12,15,8,33
+P0099,2026-08-04,20:00,Instagram,Carrossel,Institucional,4065,5317,113,10,13,27,36
+P0100,2026-08-05,12:00,Instagram,Carrossel,Bastidores,10790,15045,761,72,92,185,57
+P0226,2026-08-06,11:00,Facebook,Imagem,Eventos,1716,2203,30,2,3,2,7
+P0101,2026-08-06,12:00,Instagram,Reels,Serviços ao público,15029,17836,777,73,94,63,175
+P0326,2026-08-06,18:00,LinkedIn,Carrossel,Eventos,2874,3396,158,14,19,38,15
+P0102,2026-08-07,19:00,Instagram,Carrossel,Institucional,6912,10007,311,29,37,75,75
+P0103,2026-08-10,17:00,Instagram,Reels,Serviços ao público,11208,14100,455,43,55,36,87
+P0104,2026-08-11,13:00,Instagram,Carrossel,Datas comemorativas,6220,7958,213,20,25,51,63
+P0327,2026-08-11,19:00,LinkedIn,Artigo,Datas comemorativas,2534,3634,82,7,10,13,39
+P0105,2026-08-12,13:00,Instagram,Imagem,Datas comemorativas,3153,4534,102,9,12,6,36
+P0328,2026-08-12,20:00,LinkedIn,Artigo,Institucional,2053,2443,35,3,4,5,50
+P0329,2026-08-13,13:00,LinkedIn,Artigo,Institucional,3112,4353,71,6,8,11,87
+P0106,2026-08-13,20:00,Instagram,Reels,Institucional,10013,12771,277,26,33,22,48
+P0107,2026-08-14,09:00,Instagram,Imagem,Serviços ao público,4232,5961,172,16,20,11,42
+P0227,2026-08-14,17:00,Facebook,Link,Bastidores,2285,3305,26,2,3,0,76
+P0228,2026-08-18,08:00,Facebook,Vídeo,Utilidade pública,4212,5116,73,6,8,2,31
+P0108,2026-08-19,11:00,Instagram,Reels,Bastidores,11363,16359,724,68,88,58,51
+P0229,2026-08-19,13:00,Facebook,Imagem,Serviços ao público,2268,3167,39,3,4,2,26
+P0109,2026-08-20,11:00,Instagram,Carrossel,Datas comemorativas,7495,9585,377,35,45,91,77
+P0110,2026-08-21,11:00,Instagram,Carrossel,Institucional,3982,5638,166,15,20,40,25
+P0330,2026-08-21,12:00,LinkedIn,Artigo,Utilidade pública,1860,2490,72,6,8,11,51
+P0111,2026-08-22,18:00,Instagram,Reels,Bastidores,7160,8886,348,33,42,28,43
+P0230,2026-08-22,19:00,Facebook,Link,Institucional,1837,2186,10,0,1,0,64
+P0331,2026-08-24,09:00,LinkedIn,Artigo,Institucional,4371,5942,100,9,12,16,53
+P0231,2026-08-24,19:00,Facebook,Imagem,Serviços ao público,6918,8502,101,9,12,6,46
+P0112,2026-08-25,17:00,Instagram,Reels,Institucional,15942,19535,432,40,52,35,79
+P0332,2026-08-25,19:00,LinkedIn,Imagem,Datas comemorativas,3029,3759,69,6,8,4,28
+P0232,2026-08-26,13:00,Facebook,Imagem,Datas comemorativas,5283,7561,52,4,6,3,48
+P0113,2026-08-27,17:00,Instagram,Reels,Eventos,28522,35255,1586,150,192,128,256
+P0233,2026-08-30,18:00,Facebook,Link,Utilidade pública,7458,10394,62,5,7,1,188
+P0333,2026-08-31,11:00,LinkedIn,Imagem,Utilidade pública,2367,2903,81,7,9,5,13
+P0234,2026-08-31,12:00,Facebook,Vídeo,Institucional,3977,4693,40,3,4,1,45
+P0114,2026-08-31,13:00,Instagram,Imagem,Datas comemorativas,3505,4508,124,11,15,8,18
+P0334,2026-09-01,12:00,LinkedIn,Imagem,Eventos,2588,3225,72,6,8,4,28
+P0235,2026-09-02,20:00,Facebook,Link,Bastidores,1297,1677,13,1,1,0,21
+P0335,2026-09-02,20:00,LinkedIn,Imagem,Eventos,2407,3429,66,6,8,4,27
+P0115,2026-09-03,18:00,Instagram,Reels,Datas comemorativas,8210,11170,277,26,33,22,96
+P0236,2026-09-04,11:00,Facebook,Vídeo,Serviços ao público,7806,10688,148,14,18,6,92
+P0237,2026-09-07,09:00,Facebook,Imagem,Institucional,1614,2152,19,1,2,1,8
+P0116,2026-09-07,12:00,Instagram,Imagem,Datas comemorativas,4892,6856,126,11,15,8,57
+P0117,2026-09-09,17:00,Instagram,Carrossel,Serviços ao público,11938,16199,648,61,78,157,113
+P0238,2026-09-09,19:00,Facebook,Imagem,Bastidores,3676,5088,54,5,6,3,21
+P0118,2026-09-10,12:00,Instagram,Carrossel,Bastidores,6570,8348,473,44,57,115,44
+P0336,2026-09-10,18:00,LinkedIn,Carrossel,Eventos,2860,3429,160,15,19,38,11
+P0239,2026-09-10,19:00,Facebook,Link,Institucional,737,892,4,0,0,0,23
+P0119,2026-09-12,18:00,Instagram,Carrossel,Serviços ao público,7930,9466,463,43,56,112,34
+P0337,2026-09-13,19:00,LinkedIn,Imagem,Institucional,1729,2016,27,2,3,1,14
+P0240,2026-09-14,12:00,Facebook,Link,Bastidores,1121,1319,14,1,1,0,14
+P0120,2026-09-14,17:00,Instagram,Carrossel,Datas comemorativas,8743,10598,336,31,40,81,50
+P0241,2026-09-15,08:00,Facebook,Vídeo,Datas comemorativas,4380,5050,55,5,6,2,22
+P0338,2026-09-15,19:00,LinkedIn,Carrossel,Eventos,3690,5009,198,18,24,48,22
+P0121,2026-09-16,08:00,Instagram,Carrossel,Serviços ao público,9981,13881,503,47,61,122,71
+P0242,2026-09-16,12:00,Facebook,Imagem,Institucional,2115,2745,18,1,2,1,22
+P0243,2026-09-18,19:00,Facebook,Vídeo,Bastidores,4153,4943,100,9,12,4,28
+P0339,2026-09-21,09:00,LinkedIn,Carrossel,Utilidade pública,1331,1608,64,6,7,15,10
+P0122,2026-09-21,18:00,Instagram,Carrossel,Utilidade pública,10430,14729,565,53,68,137,112
+P0244,2026-09-22,18:00,Facebook,Vídeo,Datas comemorativas,7852,10889,86,8,10,3,44
+P0245,2026-09-23,20:00,Facebook,Imagem,Institucional,1549,2127,12,1,1,0,18
+P0340,2026-09-24,09:00,LinkedIn,Carrossel,Utilidade pública,5781,7373,223,21,27,54,35
+P0246,2026-09-24,20:00,Facebook,Link,Eventos,2079,2856,16,1,2,0,53
+P0247,2026-09-25,09:00,Facebook,Vídeo,Eventos,6793,8774,145,13,17,5,44
+P0248,2026-09-27,12:00,Facebook,Link,Institucional,1070,1507,7,0,0,0,28
+P0341,2026-09-27,20:00,LinkedIn,Imagem,Datas comemorativas,1664,2163,28,2,3,1,11
+P0342,2026-09-28,08:00,LinkedIn,Carrossel,Utilidade pública,2933,3632,117,11,14,28,29
+P0249,2026-09-28,17:00,Facebook,Imagem,Datas comemorativas,1222,1448,13,1,1,0,6
+P0123,2026-09-29,17:00,Instagram,Imagem,Datas comemorativas,5389,6940,177,16,21,12,29
+P0343,2026-09-30,08:00,LinkedIn,Imagem,Utilidade pública,1642,2105,51,4,6,3,17
+P0124,2026-09-30,18:00,Instagram,Imagem,Bastidores,5121,6996,281,26,34,19,55
+P0250,2026-10-01,20:00,Facebook,Imagem,Eventos,3454,4396,46,4,5,3,22
+P0251,2026-10-02,09:00,Facebook,Link,Serviços ao público,3424,4853,37,3,4,1,100
+P0344,2026-10-02,17:00,LinkedIn,Artigo,Bastidores,3321,4360,138,13,16,22,39
+P0252,2026-10-05,13:00,Facebook,Imagem,Datas comemorativas,2400,2896,28,2,3,1,19
+P0125,2026-10-05,18:00,Instagram,Carrossel,Serviços ao público,13911,16497,851,80,103,207,102
+P0345,2026-10-06,20:00,LinkedIn,Artigo,Bastidores,2882,3427,97,9,11,15,99
+P0126,2026-10-07,12:00,Instagram,Reels,Eventos,9567,11490,384,36,46,31,59
+P0346,2026-10-07,20:00,LinkedIn,Artigo,Utilidade pública,5035,6226,187,17,22,30,104
+P0253,2026-10-08,12:00,Facebook,Link,Bastidores,1878,2515,25,2,3,0,25
+P0254,2026-10-09,09:00,Facebook,Vídeo,Serviços ao público,6428,8655,92,8,11,3,66
+P0255,2026-10-10,13:00,Facebook,Link,Serviços ao público,2460,3327,27,2,3,0,30
+P0347,2026-10-13,08:00,LinkedIn,Carrossel,Bastidores,3274,4700,144,13,17,35,14
+P0256,2026-10-13,18:00,Facebook,Imagem,Institucional,1652,2161,14,1,1,0,10
+P0257,2026-10-14,08:00,Facebook,Link,Bastidores,1957,2591,17,1,2,0,29
+P0127,2026-10-14,13:00,Instagram,Carrossel,Bastidores,6013,7643,500,47,60,121,53
+P0128,2026-10-15,08:00,Instagram,Reels,Institucional,7769,8975,183,17,22,14,34
+P0348,2026-10-15,13:00,LinkedIn,Carrossel,Utilidade pública,5361,6284,169,16,20,41,42
+P0349,2026-10-16,08:00,LinkedIn,Imagem,Bastidores,2438,3064,83,7,10,5,12
+P0258,2026-10-16,17:00,Facebook,Vídeo,Utilidade pública,6203,8162,85,8,10,3,29
+P0129,2026-10-18,11:00,Instagram,Imagem,Institucional,3210,3883,59,5,7,4,24
+P0259,2026-10-19,08:00,Facebook,Link,Datas comemorativas,2100,2796,14,1,1,0,36
+P0130,2026-10-19,19:00,Instagram,Imagem,Utilidade pública,10856,14798,330,31,40,22,79
+P0260,2026-10-21,19:00,Facebook,Vídeo,Eventos,3797,5310,57,5,7,2,37
+P0350,2026-10-21,19:00,LinkedIn,Imagem,Eventos,1520,2034,56,5,6,3,9
+P0131,2026-10-22,09:00,Instagram,Reels,Serviços ao público,14822,19846,533,50,64,43,95
+P0261,2026-10-23,13:00,Facebook,Link,Serviços ao público,1492,1800,11,1,1,0,21
+P0132,2026-10-23,18:00,Instagram,Reels,Eventos,12216,14409,514,48,62,41,90
+P0133,2026-10-25,09:00,Instagram,Carrossel,Serviços ao público,6974,9280,303,28,36,73,36
+P0262,2026-10-26,18:00,Facebook,Imagem,Eventos,2560,3269,45,4,5,3,12
+P0134,2026-10-27,11:00,Instagram,Imagem,Utilidade pública,7369,8623,239,22,29,16,79
+P0263,2026-10-27,18:00,Facebook,Vídeo,Serviços ao público,3867,5356,55,5,6,2,37
+P0135,2026-10-29,19:00,Instagram,Carrossel,Eventos,11091,15664,663,62,80,161,76
+P0136,2026-10-30,09:00,Instagram,Carrossel,Institucional,4982,5813,159,15,19,38,55
+P0137,2026-11-02,11:00,Instagram,Carrossel,Institucional,5555,6831,206,19,25,50,26
+P0264,2026-11-02,13:00,Facebook,Vídeo,Institucional,2861,3718,25,2,3,1,27
+P0138,2026-11-03,11:00,Instagram,Imagem,Datas comemorativas,4144,5257,151,14,18,10,49
+P0139,2026-11-04,08:00,Instagram,Imagem,Institucional,4701,6728,115,10,14,7,52
+P0351,2026-11-04,17:00,LinkedIn,Carrossel,Utilidade pública,2345,2957,86,8,10,20,21
+P0265,2026-11-06,08:00,Facebook,Imagem,Bastidores,2184,3122,44,4,5,3,13
+P0140,2026-11-06,13:00,Instagram,Carrossel,Serviços ao público,5903,8520,277,26,33,67,45
+P0266,2026-11-09,17:00,Facebook,Vídeo,Utilidade pública,3145,3876,45,4,5,1,27
+P0267,2026-11-10,12:00,Facebook,Vídeo,Datas comemorativas,3691,5062,46,4,5,1,42
+P0268,2026-11-11,08:00,Facebook,Imagem,Datas comemorativas,1908,2565,18,1,2,1,21
+P0141,2026-11-11,09:00,Instagram,Reels,Datas comemorativas,11424,14161,466,44,56,37,86
+P0352,2026-11-11,19:00,LinkedIn,Imagem,Utilidade pública,6528,8733,147,13,17,9,29
+P0142,2026-11-12,08:00,Instagram,Carrossel,Institucional,6717,9469,274,25,33,66,34
+P0269,2026-11-13,08:00,Facebook,Link,Datas comemorativas,1131,1399,7,0,0,0,36
+P0143,2026-11-13,18:00,Instagram,Reels,Datas comemorativas,14781,20653,596,56,72,48,121
+P0353,2026-11-13,19:00,LinkedIn,Artigo,Utilidade pública,3631,4419,143,13,17,23,125
+P0144,2026-11-14,08:00,Instagram,Carrossel,Datas comemorativas,6924,9268,334,31,40,81,60
+P0145,2026-11-15,18:00,Instagram,Reels,Bastidores,10194,13496,558,52,67,45,102
+P0146,2026-11-17,19:00,Instagram,Reels,Eventos,14124,16521,681,64,82,55,92
+P0147,2026-11-20,18:00,Instagram,Carrossel,Serviços ao público,8727,11278,527,49,64,128,96
+P0354,2026-11-20,19:00,LinkedIn,Carrossel,Bastidores,3785,5106,160,15,19,39,29
+P0270,2026-11-21,18:00,Facebook,Vídeo,Serviços ao público,8424,11753,110,10,13,4,64
+P0148,2026-11-22,12:00,Instagram,Imagem,Bastidores,3747,4348,161,15,19,10,31
+P0271,2026-11-22,17:00,Facebook,Imagem,Utilidade pública,1977,2629,32,3,3,2,16
+P0272,2026-11-23,13:00,Facebook,Vídeo,Utilidade pública,5475,7640,114,10,13,4,44
+P0273,2026-11-25,17:00,Facebook,Link,Utilidade pública,2777,3837,20,1,2,0,79
+P0355,2026-11-25,17:00,LinkedIn,Carrossel,Eventos,1826,2171,100,9,12,24,9
+P0274,2026-11-26,08:00,Facebook,Imagem,Datas comemorativas,1934,2721,28,2,3,1,17
+P0149,2026-11-26,12:00,Instagram,Reels,Bastidores,6988,8039,306,28,37,24,37
+P0150,2026-11-27,17:00,Instagram,Imagem,Serviços ao público,6045,7334,177,16,21,12,48
+P0275,2026-11-27,17:00,Facebook,Vídeo,Institucional,3317,4070,27,2,3,1,20
+P0151,2026-11-28,11:00,Instagram,Reels,Institucional,7686,9143,276,26,33,22,53
+P0276,2026-11-28,20:00,Facebook,Imagem,Utilidade pública,2602,3577,46,4,5,3,30
+P0152,2026-11-29,11:00,Instagram,Carrossel,Eventos,10069,13187,719,68,87,175,115
+P0153,2026-11-30,08:00,Instagram,Reels,Datas comemorativas,4281,5806,143,13,17,11,30
